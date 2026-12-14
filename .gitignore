@@ -1,0 +1,62 @@
+# Build directories and generated CMake files
+out/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+
+# Visual Studio / MSVC generated files
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.VC.db
+*.pdb
+*.ilk
+*.obj
+*.tlog/
+Debug/
+Release/
+x64/
+x86/
+
+# Project-generated binaries and libraries
+bin/*.exe
+bin/*.dll
+bin/*.pdb
+lib/*.lib
+lib/*.dll
+lib/*.pdb
+
+# Runtime logs and temporary files
+log/*.log
+*.tmp
+*.temp
+*.cache
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local tool and assistant state
+.claude/
+.codex/
+.agents/
+
+# Third-party asset files. Keep the per-asset README/license records tracked.
+data/clean/*
+data/dirt/*
+data/HdrOutdoorFieldBaseballDayClear001/*
+!data/HdrOutdoorFieldBaseballDayClear001/README.md
+!data/HdrOutdoorFieldBaseballDayClear001/license.txt
+data/Poliigon_GrassPatchyGround_4585/2K/*
+data/Poliigon_GrassPatchyGround_4585/*
+!data/Poliigon_GrassPatchyGround_4585/README.md
+!data/Poliigon_GrassPatchyGround_4585/license.txt
+
